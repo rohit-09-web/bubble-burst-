@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#cfe0dc" />
+    <title>Bubble Breath</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="app">
+      <header class="topbar">
+        <a class="brand" href="#" aria-label="Bubble Breath home">
+          <span class="brand-mark" aria-hidden="true">
+            <span></span>
+          </span>
+          <span>Bubble Breath</span>
+        </a>
+
+        <div class="actions">
+          <button class="icon-button" id="soundButton" type="button" aria-label="Mute sound" aria-pressed="true">
+            <svg class="sound-on" viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M11 5 6.8 8.5H3.5v7h3.3L11 19V5Z" />
+              <path d="M15 8.2a5.5 5.5 0 0 1 0 7.6M17.8 5.5a9 9 0 0 1 0 13" />
+            </svg>
+            <svg class="sound-off" viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M11 5 6.8 8.5H3.5v7h3.3L11 19V5ZM16 9l5 5m0-5-5 5" />
+            </svg>
+          </button>
+          <button class="icon-button" id="resetButton" type="button" aria-label="Reset bubbles">
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M20 11a8 8 0 1 0-2.3 5.7M20 11V5m0 6h-6" />
+            </svg>
+          </button>
+        </div>
+      </header>
+
+      <section class="scene" id="scene" aria-label="Relaxing bubble popping area">
+        <div class="ambient ambient-one"></div>
+        <div class="ambient ambient-two"></div>
+        <div class="bubbles" id="bubbles"></div>
+
+        <div class="prompt" id="prompt">
+          <p class="eyebrow">take a breath</p>
+          <h1>Let each bubble<br /><em>float away</em></h1>
+        </div>
+      </section>
+
+      <footer class="breathe-bar">
+        <button class="breath-button" id="breathButton" type="button" aria-label="Start a breathing guide">
+          <span class="breath-ring"><span></span></span>
+          <span class="breath-copy">
+            <small>Breathe with me</small>
+            <strong id="breathText">inhale</strong>
+          </span>
+        </button>
+        <div class="count" aria-live="polite">
+          <strong id="bubbleCount">24</strong>
+          <span>bubbles left</span>
+        </div>
+      </footer>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
